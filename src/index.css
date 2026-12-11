@@ -1,0 +1,398 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+
+@theme {
+  --color-paper: #fbfbf9;
+  --color-tile: #f3f3f1;
+  --color-tile-hover: #ededea;
+  --color-ink: #111111;
+  --color-muted: #6f6f6b;
+  --color-line: rgb(17 17 17 / 0.08);
+  /* raised surfaces: menus, sheets, the dock, a focused field */
+  --color-surface: #ffffff;
+  /* resting fields and chips */
+  --color-field: #ecece9;
+  /* Finder's selection blue: a picked icon's label, a folder under a dragged bottle */
+  --color-select: #0a64d6;
+  /* ink on the bottle tiles, which stay light paper in both themes */
+  --color-on-tile: #111111;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root {
+  color-scheme: light;
+}
+
+/*
+ * dark mode: Automatic follows the system, Light and Dark set data-theme on <html> (see lib/theme.ts).
+ * The palette is the same quiet one, inverted: near-black paper, raised greys, off-white ink.
+ */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --color-paper: #2b2b29;
+    --color-tile: #e4e3de;
+    --color-tile-hover: #dddcd6;
+    --color-ink: #ededea;
+    --color-muted: #a5a5a0;
+    --color-line: rgb(237 237 234 / 0.1);
+    --color-surface: #363634;
+    --color-field: #3d3d3b;
+  }
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-paper: #2b2b29;
+  --color-tile: #e4e3de;
+  --color-tile-hover: #dddcd6;
+  --color-ink: #ededea;
+  --color-muted: #a5a5a0;
+  --color-line: rgb(237 237 234 / 0.1);
+  --color-surface: #363634;
+  --color-field: #3d3d3b;
+}
+
+html,
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.45;
+  font-feature-settings: 'ss01', 'cv11';
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-height: 100dvh;
+}
+
+/* no visible scrollbars anywhere; scrolling still works by wheel, touch and keys */
+* {
+  scrollbar-width: none;
+}
+::-webkit-scrollbar {
+  display: none;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-ink) 14%, transparent);
+}
+
+:focus-visible {
+  outline: 1.5px solid var(--color-ink);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+/* fields whose caret (or container) already shows focus */
+.no-ring:focus-visible {
+  outline: none;
+  border-radius: 0;
+}
+
+input,
+textarea {
+  caret-color: var(--color-ink);
+}
+
+/* text links: the one interactive voice on the page */
+.link {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, currentColor 30%, transparent);
+  transition: text-decoration-color 0.25s, color 0.25s;
+  &:hover {
+    text-decoration-color: currentColor;
+  }
+}
+.link-quiet {
+  color: var(--color-muted);
+  transition: color 0.25s;
+  &:hover,
+  &[aria-pressed='true'],
+  &[aria-current='true'] {
+    color: var(--color-ink);
+  }
+}
+
+/* the settings cog: turns while hovered (or while its page arrives), and pauses where it stopped */
+.cog {
+  transform-origin: 40px 32px;
+  transform-box: view-box;
+  animation: cog-spin 2.4s linear infinite;
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cog[data-spin='true'] {
+    animation-play-state: running;
+  }
+}
+
+@keyframes cog-spin {
+  to {
+    rotate: 360deg;
+  }
+}
+
+/* bottle photos sit on white; multiply melts the white into the tile grey */
+.photo-blend {
+  mix-blend-mode: multiply;
+}
+/* in dark mode the tiles stay light paper (like the receipt), so multiply still works there */
+/* a bottle photo straight on the page (the path) gets a small tile of its own in dark mode */
+.photo-chip {
+  display: block;
+  border-radius: 7px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .photo-chip {
+    background: var(--color-tile);
+  }
+}
+:root[data-theme='dark'] .photo-chip {
+  background: var(--color-tile);
+}
+
+/* thin range used for "how much is left" */
+.range {
+  appearance: none;
+  height: 18px;
+  background: transparent;
+  cursor: pointer;
+  &::-webkit-slider-runnable-track {
+    height: 1px;
+    background: linear-gradient(var(--color-ink), var(--color-ink)) 0 / var(--val, 50%) 100% no-repeat, color-mix(in srgb, var(--color-ink) 15%, transparent);
+  }
+  &::-moz-range-track {
+    height: 1px;
+    background: color-mix(in srgb, var(--color-ink) 15%, transparent);
+  }
+  &::-moz-range-progress {
+    height: 1px;
+    background: var(--color-ink);
+  }
+  &::-webkit-slider-thumb {
+    appearance: none;
+    width: 11px;
+    height: 11px;
+    margin-top: -5px;
+    border-radius: 50%;
+    background: var(--color-ink);
+  }
+  &::-moz-range-thumb {
+    width: 11px;
+    height: 11px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--color-ink);
+  }
+}
+
+/* ───────── dialogs ───────── */
+dialog:modal {
+  overscroll-behavior: contain;
+  max-width: none;
+  max-height: none;
+}
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: transparent;
+}
+dialog.page::backdrop {
+  background: var(--color-paper);
+}
+dialog.sheet::backdrop {
+  background: color-mix(in srgb, var(--color-paper) 60%, transparent);
+}
+
+.sheet {
+  margin: auto auto 0;
+  width: min(520px, 100vw);
+  translate: 0 0;
+  transition:
+    translate 0.6s var(--ease-out-expo),
+    display 0.6s allow-discrete,
+    overlay 0.6s allow-discrete;
+  @starting-style {
+    translate: 0 100%;
+  }
+  &:not([open]) {
+    translate: 0 100%;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+/* ───────── receipt ───────── */
+/* on wide screens the receipt scrolls in its own column; its lower edge fades rather than being cut */
+@media (width >= 64rem) {
+  .fade-col {
+    mask-image: linear-gradient(to bottom, #000 calc(100% - 56px), transparent);
+  }
+}
+
+/* the slip stays paper in dark mode, a little dimmer so it doesn't glare */
+:root {
+  --receipt-paper: #fefefc;
+  --receipt-ink: #1d1d1b;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --receipt-paper: #e6e5e0;
+  }
+}
+:root[data-theme='dark'] {
+  --receipt-paper: #e6e5e0;
+}
+.receipt {
+  --tooth: 7px;
+  --ink: var(--receipt-ink);
+  container-type: inline-size;
+  /* thermal paper: a touch cooler than the page, with a faint grain, and a shadow where it leaves the slot */
+  background:
+    linear-gradient(to bottom, rgb(17 17 17 / 0.07), transparent 14px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .028 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+    var(--receipt-paper);
+  font-family: var(--font-mono);
+  color: var(--ink);
+  /* torn zig-zag bottom edge */
+  -webkit-mask:
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / calc(var(--tooth) * 2) 100%;
+  mask:
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / calc(var(--tooth) * 2) 100%;
+  padding: 26px 0 calc(var(--tooth) + 22px);
+}
+/* a fixed column grid, sized so --cols characters fill the paper less its margins; Receipt picks fewer columns on narrow paper so the type stays at 11px or more */
+.receipt-body {
+  --fs: min(12.5px, calc((100cqi - 36px) / var(--cols) / 0.6));
+  font-size: var(--fs);
+  line-height: 1.65;
+  width: calc(var(--cols) * 1ch);
+  margin-inline: auto;
+  white-space: pre-wrap;
+  font-variant-ligatures: none;
+}
+.rline {
+  /* uneven print-head heat, and a hint of bleed into the paper */
+  opacity: var(--heat, 1);
+  text-shadow: 0 0 0.6px rgb(29 29 27 / 0.45);
+}
+.rline .faint,
+.rline.faint {
+  /* 4.5:1 on the dimmer dark-mode paper, even on the lightest-printed line */
+  color: rgb(29 29 27 / 0.7);
+}
+/* printer modes: double size, inverse */
+.rline.dbl {
+  font-size: 2em;
+  line-height: 1.15;
+  padding-block: 0.1em;
+  font-weight: 500;
+  white-space: normal;
+  text-wrap: balance;
+}
+.rline .inverse {
+  background: var(--ink);
+  color: var(--receipt-paper);
+  font-weight: 500;
+  text-shadow: none;
+}
+.note-item {
+  display: inline-flex;
+  gap: 2ch;
+  max-width: 100%;
+  text-align: left;
+  white-space: pre;
+  border-radius: 2px;
+  transition: background-color 150ms;
+}
+.note-name {
+  white-space: normal;
+}
+/* on touch screens each note row is tall enough to tap */
+@media (pointer: coarse) {
+  .note-item {
+    min-height: 26px;
+    align-items: center;
+  }
+}
+.note-item:hover .note-name {
+  background: rgb(17 17 17 / 0.06);
+}
+.note-item.is-picked .note-name {
+  background: var(--ink);
+  color: var(--receipt-paper);
+}
+.rbar {
+  display: inline-block;
+  vertical-align: -0.12em;
+  width: calc(var(--len) * 1ch);
+  height: 1em;
+  background:
+    linear-gradient(currentColor, currentColor) 0 0 / calc(var(--v) * 100%) 100% no-repeat,
+    radial-gradient(circle, rgb(29 29 27 / 0.45) 0.5px, transparent 0.9px) 0 0 / 3px 3px;
+}
+.rdot {
+  display: inline-block;
+  width: 1ch;
+  height: 0.62em;
+  background: radial-gradient(circle closest-side, transparent 68%, currentColor 72% 92%, transparent 96%);
+}
+.rdot.on {
+  background: radial-gradient(circle closest-side, currentColor 92%, transparent 96%);
+}
+/* hairline frame drawn by a wrapper filter so it follows the torn edge */
+.receipt-frame {
+  filter: drop-shadow(0 0 0.5px rgb(17 17 17 / 0.35)) drop-shadow(0 14px 18px rgb(17 17 17 / 0.06));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .receipt-feed[data-printing='true'] {
+    animation: feed var(--feed-ms) steps(var(--feed-steps)) both;
+  }
+  .receipt-feed[data-printing='true'] .rline {
+    animation: type 380ms steps(22) both;
+    animation-delay: calc(var(--i) * var(--line-ms));
+  }
+}
+
+@keyframes feed {
+  from {
+    translate: 0 -100%;
+  }
+  to {
+    translate: 0 0;
+  }
+}
+@keyframes type {
+  from {
+    clip-path: inset(-2em 100% -2em 0);
+  }
+  to {
+    clip-path: inset(-2em 0 -2em 0);
+  }
+}
+
+/* the folder list under "Add to a folder" slides out to the left of the link */
+@keyframes reel-in {
+  from {
+    opacity: 0;
+    translate: 8px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .folder-reel {
+    animation: none !important;
+  }
+}
