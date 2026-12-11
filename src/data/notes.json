@@ -1,0 +1,427 @@
+{
+  "dior-sauvage-edt": {
+    "year": 2015,
+    "perfumers": ["François Demachy"],
+    "concentration": "Eau de Toilette",
+    "notes": {
+      "top": ["Calabrian Bergamot", "Pepper"],
+      "heart": ["Sichuan Pepper", "Lavender", "Pink Pepper", "Vetiver", "Patchouli", "Geranium", "Elemi"],
+      "base": ["Ambroxan", "Cedar", "Labdanum"]
+    },
+    "accords": [
+      {"name": "fresh spicy", "strength": 100},
+      {"name": "amber", "strength": 85},
+      {"name": "citrus", "strength": 75},
+      {"name": "aromatic", "strength": 65},
+      {"name": "woody", "strength": 50},
+      {"name": "lavender", "strength": 35}
+    ],
+    "seasons": {"spring": 85, "summer": 75, "autumn": 65, "winter": 45, "day": 90, "night": 65},
+    "longevity": 4,
+    "projection": 4,
+    "sources": [
+      "https://www.dior.com/en_us/beauty/products/sauvage-eau-de-toilette-Y0685240.html",
+      "https://www.sephora.com/product/sauvage-P400057",
+      "https://basenotes.com/fragrances/sauvage-by-christian-dior.26146888",
+      "https://www.olfastory.com/en/perfume/sauvage/composition"
+    ]
+  },
+  "chanel-bleu-de-chanel-edp": {
+    "year": 2014,
+    "perfumers": ["Jacques Polge"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Grapefruit", "Lemon", "Mint", "Bergamot", "Pink Pepper"],
+      "heart": ["Ginger", "Nutmeg", "Jasmine"],
+      "base": ["Incense", "Cedar", "New Caledonian Sandalwood", "Amberwood", "Tonka Bean", "Vanilla"]
+    },
+    "accords": [
+      {"name": "citrus", "strength": 100},
+      {"name": "woody", "strength": 90},
+      {"name": "amber", "strength": 70},
+      {"name": "warm spicy", "strength": 55},
+      {"name": "aromatic", "strength": 50},
+      {"name": "smoky", "strength": 35}
+    ],
+    "seasons": {"spring": 80, "summer": 60, "autumn": 80, "winter": 60, "day": 85, "night": 75},
+    "longevity": 4,
+    "projection": 3,
+    "sources": [
+      "https://www.chanel.com/us/fragrance/p/107350/bleu-de-chanel-eau-de-parfum-spray/",
+      "https://basenotes.com/fragrances/bleu-de-chanel-eau-de-parfum-by-chanel.26145039",
+      "https://www.boots.com/chanel-bleu-de-chanel-eau-de-parfum-100ml-10179150",
+      "https://www.olfastory.com/en/perfume/chanel-bleu-de-chanel-eau-de-parfum-vaporisateur/composition"
+    ]
+  },
+  "creed-aventus-edp": {
+    "year": 2010,
+    "perfumers": ["Olivier Creed", "Erwin Creed"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Lemon", "Pink Pepper", "Apple", "Bergamot", "Blackcurrant"],
+      "heart": ["Pineapple", "Jasmine", "Patchouli"],
+      "base": ["Birch", "Ambergris", "Cedarwood", "Oakmoss", "Musk"]
+    },
+    "accords": [
+      {"name": "fruity", "strength": 100},
+      {"name": "smoky", "strength": 75},
+      {"name": "woody", "strength": 70},
+      {"name": "citrus", "strength": 65},
+      {"name": "musky", "strength": 50},
+      {"name": "leather", "strength": 40}
+    ],
+    "seasons": {"spring": 90, "summer": 80, "autumn": 65, "winter": 40, "day": 90, "night": 60},
+    "longevity": 4,
+    "projection": 4,
+    "sources": [
+      "https://www.creedfragrance.com/c/fragrances/aventus-collection/",
+      "https://www.olfastory.com/en/perfume/aventus-creed/composition"
+    ]
+  },
+  "ysl-y-edp": {
+    "year": 2018,
+    "perfumers": ["Dominique Ropion"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Apple", "Bergamot", "Ginger", "Elemi", "Aldehydes"],
+      "heart": ["Sage", "Geranium", "Juniper Berries", "Lavender"],
+      "base": ["Amberwood", "Tonka Bean", "Vetiver", "Olibanum"]
+    },
+    "accords": [
+      {"name": "aromatic", "strength": 100},
+      {"name": "fresh spicy", "strength": 80},
+      {"name": "fruity", "strength": 70},
+      {"name": "amber", "strength": 65},
+      {"name": "woody", "strength": 60},
+      {"name": "sweet", "strength": 40}
+    ],
+    "seasons": {"spring": 80, "summer": 55, "autumn": 80, "winter": 60, "day": 80, "night": 80},
+    "longevity": 4,
+    "projection": 4,
+    "sources": [
+      "https://www.boots.com/yves-saint-laurent-y-eau-de-parfum-100ml-10255894",
+      "https://www.spacenk.com/us/fragrance/personal-fragrance/fragrance/y-eau-de-parfum-MUK200065942.html",
+      "https://www.olfastory.com/en/perfume/y-men-0/composition"
+    ]
+  },
+  "armani-acqua-di-gio-profondo-edp": {
+    "year": 2020,
+    "perfumers": ["Alberto Morillas"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Sea Notes", "Aquozone", "Bergamot", "Green Mandarin"],
+      "heart": ["Rosemary", "Lavender", "Cypress", "Mastic"],
+      "base": ["Mineral Amber", "Patchouli", "Musk"]
+    },
+    "accords": [
+      {"name": "marine", "strength": 100},
+      {"name": "aromatic", "strength": 80},
+      {"name": "citrus", "strength": 65},
+      {"name": "mineral", "strength": 55},
+      {"name": "woody", "strength": 45},
+      {"name": "musky", "strength": 35}
+    ],
+    "seasons": {"spring": 85, "summer": 95, "autumn": 45, "winter": 20, "day": 95, "night": 45},
+    "longevity": 3,
+    "projection": 3,
+    "sources": [
+      "https://www.giorgioarmanibeauty-usa.com/fragrances/mens-cologne/acqua-di-gio/acqua-di-gio-profondo-eau-de-parfum/A2267.html",
+      "https://basenotes.com/fragrances/acqua-di-gio-profondo-by-giorgio-armani.26160651",
+      "https://www.boots.com/giorgio-armani-acqua-di-gio-profondo-eau-de-parfum-100ml-10349713",
+      "https://www.fragrancenet.com/cologne/giorgio-armani/acqua-di-gio-profondo/eau-de-parfum"
+    ]
+  },
+  "versace-eros-edt": {
+    "year": 2012,
+    "perfumers": ["Aurélien Guichard"],
+    "concentration": "Eau de Toilette",
+    "notes": {
+      "top": ["Mint", "Green Apple", "Italian Lemon", "Mandarin"],
+      "heart": ["Tonka Bean", "Ambroxan", "Geranium", "Clary Sage"],
+      "base": ["Madagascar Vanilla", "Virginia Cedar", "Atlas Cedar", "Vetiver", "Oakmoss", "Patchouli"]
+    },
+    "accords": [
+      {"name": "sweet", "strength": 100},
+      {"name": "vanilla", "strength": 85},
+      {"name": "aromatic", "strength": 75},
+      {"name": "fresh spicy", "strength": 60},
+      {"name": "fruity", "strength": 55},
+      {"name": "amber", "strength": 50}
+    ],
+    "seasons": {"spring": 70, "summer": 45, "autumn": 80, "winter": 75, "day": 55, "night": 95},
+    "longevity": 4,
+    "projection": 5,
+    "sources": [
+      "https://www.versace.com/us/en/men/accessories/fragrances-body-care/eros/eros-edt-100-ml-blue/R740010-R100MLS_RNUL.html",
+      "https://www.notino.co.uk/versace/eros-eau-de-toilette-for-men/",
+      "https://basenotes.com/fragrances/eros-by-versace.26138689"
+    ]
+  },
+  "rabanne-1-million-edt": {
+    "year": 2008,
+    "perfumers": ["Christophe Raynaud", "Olivier Pescheux", "Michel Girard"],
+    "concentration": "Eau de Toilette",
+    "notes": {
+      "top": ["Blood Mandarin", "Grapefruit", "Peppermint"],
+      "heart": ["Cinnamon", "Rose Absolute", "Spicy Notes"],
+      "base": ["Leather", "Amber", "Woody Notes", "Indian Patchouli"]
+    },
+    "accords": [
+      {"name": "warm spicy", "strength": 100},
+      {"name": "sweet", "strength": 85},
+      {"name": "leather", "strength": 70},
+      {"name": "amber", "strength": 65},
+      {"name": "citrus", "strength": 45},
+      {"name": "woody", "strength": 40}
+    ],
+    "seasons": {"spring": 45, "summer": 20, "autumn": 85, "winter": 90, "day": 45, "night": 95},
+    "longevity": 4,
+    "projection": 4,
+    "sources": [
+      "https://www.rabanne.com/us/en_US/fragrance/p/1-million--000000000065249551",
+      "https://www.harrods.com/en-us/p/paco-rabanne-1-million-eau-de-toilette-100ml-000000000001654668",
+      "https://basenotes.com/fragrances/1-million-by-paco-rabanne.26129285",
+      "https://www.notino.co.uk/paco-rabanne/1-million-eau-de-toilette-for-men/"
+    ]
+  },
+  "jpg-le-male-elixir": {
+    "year": 2023,
+    "perfumers": ["Quentin Bisch"],
+    "concentration": "Parfum",
+    "notes": {
+      "top": ["Lavender", "Mint"],
+      "heart": ["Tonka Bean", "Vanilla"],
+      "base": ["Benzoin", "Honey", "Tobacco"]
+    },
+    "accords": [
+      {"name": "sweet", "strength": 100},
+      {"name": "vanilla", "strength": 85},
+      {"name": "lavender", "strength": 75},
+      {"name": "balsamic", "strength": 65},
+      {"name": "amber", "strength": 55},
+      {"name": "tobacco", "strength": 40}
+    ],
+    "seasons": {"spring": 30, "summer": 10, "autumn": 85, "winter": 100, "day": 40, "night": 95},
+    "longevity": 5,
+    "projection": 5,
+    "sources": [
+      "https://www.boots.com/jean-paul-gaultier-le-male-elixir-parfum-125ml-10328203",
+      "https://www.sephora.com/product/jean-paul-gaultier-le-male-elixir-P510806",
+      "https://basenotes.com/fragrances/le-male-elixir-by-jean-paul-gaultier.26252220",
+      "https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/le-male-elixir"
+    ]
+  },
+  "dior-homme-intense-edp": {
+    "year": 2011,
+    "perfumers": ["François Demachy"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Lavender", "Tuscan Iris"],
+      "heart": ["Ecuadorian Ambrette", "Pear"],
+      "base": ["Virginia Cedar", "Vetiver"]
+    },
+    "accords": [
+      {"name": "iris", "strength": 100},
+      {"name": "powdery", "strength": 85},
+      {"name": "woody", "strength": 65},
+      {"name": "musky", "strength": 55},
+      {"name": "lavender", "strength": 40},
+      {"name": "fruity", "strength": 30}
+    ],
+    "seasons": {"spring": 50, "summer": 15, "autumn": 90, "winter": 90, "day": 50, "night": 90},
+    "longevity": 4,
+    "projection": 3,
+    "sources": [
+      "https://www.dior.com/en_gb/beauty/products/dior-homme-intense-F077926009.html",
+      "https://www.dior.com/en_us/beauty/products/dior-homme-intense-Y0479201.html",
+      "https://www.harrods.com/en-us/p/dior-homme-intense-eau-de-parfum-100ml-000000000006763175",
+      "https://www.sephora.com/product/dior-homme-intense-edp-P524935"
+    ]
+  },
+  "hermes-terre-dhermes-edt": {
+    "year": 2006,
+    "perfumers": ["Jean-Claude Ellena"],
+    "concentration": "Eau de Toilette",
+    "notes": {
+      "top": ["Orange", "Grapefruit"],
+      "heart": ["Pepper", "Pelargonium", "Flint"],
+      "base": ["Vetiver", "Cedar", "Patchouli", "Benzoin"]
+    },
+    "accords": [
+      {"name": "citrus", "strength": 100},
+      {"name": "woody", "strength": 90},
+      {"name": "earthy", "strength": 70},
+      {"name": "vetiver", "strength": 65},
+      {"name": "mineral", "strength": 55},
+      {"name": "fresh spicy", "strength": 45}
+    ],
+    "seasons": {"spring": 85, "summer": 70, "autumn": 80, "winter": 50, "day": 95, "night": 50},
+    "longevity": 4,
+    "projection": 3,
+    "sources": [
+      "https://basenotes.com/fragrances/terre-dhermes-by-hermes.26125219",
+      "https://en.wikipedia.org/wiki/Terre_d'Herm%C3%A8s"
+    ]
+  },
+  "prada-luna-rossa-carbon-edt": {
+    "year": 2017,
+    "perfumers": ["Daniela Andrier"],
+    "concentration": "Eau de Toilette",
+    "notes": {
+      "top": ["Italian Bergamot", "Pepper"],
+      "heart": ["Lavender", "Geranium", "Metallic Notes", "Watery Notes"],
+      "base": ["Ambroxan", "Patchouli"]
+    },
+    "accords": [
+      {"name": "aromatic", "strength": 100},
+      {"name": "lavender", "strength": 85},
+      {"name": "amber", "strength": 70},
+      {"name": "citrus", "strength": 60},
+      {"name": "fresh spicy", "strength": 50},
+      {"name": "mineral", "strength": 40}
+    ],
+    "seasons": {"spring": 90, "summer": 75, "autumn": 65, "winter": 40, "day": 90, "night": 60},
+    "longevity": 4,
+    "projection": 3,
+    "sources": [
+      "https://www.prada-beauty.com/fragrance/luna-rossa/luna-rossa-carbon-eau-de-toilette/MPL01367.html",
+      "https://basenotes.com/fragrances/luna-rossa-carbon-by-prada.26151965",
+      "https://www.notino.co.uk/prada/luna-rossa-carbon-eau-de-toilette-for-men/",
+      "https://www.boots.com/prada-luna-rossa-carbon-eau-de-toilette-100ml-10228720"
+    ]
+  },
+  "valentino-born-in-roma-uomo-edt": {
+    "year": 2019,
+    "perfumers": ["Antoine Maisondieu", "Guillaume Flavigny"],
+    "concentration": "Eau de Toilette",
+    "notes": {
+      "top": ["Violet Leaf", "Ginger", "Cedrat"],
+      "heart": ["Sage", "Mineral Salt Accord", "Lavender"],
+      "base": ["Smoked Vetiver", "Guaiac Wood", "Akigalawood"]
+    },
+    "accords": [
+      {"name": "woody", "strength": 100},
+      {"name": "vetiver", "strength": 80},
+      {"name": "green", "strength": 70},
+      {"name": "aromatic", "strength": 65},
+      {"name": "mineral", "strength": 55},
+      {"name": "smoky", "strength": 45}
+    ],
+    "seasons": {"spring": 75, "summer": 50, "autumn": 85, "winter": 70, "day": 65, "night": 85},
+    "longevity": 4,
+    "projection": 4,
+    "sources": [
+      "https://www.valentino-beauty.com/int/fragrances/men-fragrances/born-in-roma-uomo/born-in-roma-uomo-eau-de-toilette/MPL00475.html",
+      "https://www.boots.com/valentino-uomo-born-in-roma-edt-50ml-10269816",
+      "https://basenotes.com/fragrances/valentino-uomo-born-in-roma-by-valentino.26162077",
+      "https://www.parfumo.com/Perfumes/Valentino/valentino-uomo-born-in-roma"
+    ]
+  },
+  "viktor-rolf-spicebomb-extreme-edp": {
+    "year": 2015,
+    "perfumers": ["Carlos Benaïm", "Jean-Christophe Hérault"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Lavender", "Black Pepper", "Grapefruit", "Pimento"],
+      "heart": ["Saffron", "Cinnamon", "Cumin"],
+      "base": ["Tobacco", "Vanilla", "Bourbon", "Cistus", "Amberwood"]
+    },
+    "accords": [
+      {"name": "warm spicy", "strength": 100},
+      {"name": "tobacco", "strength": 85},
+      {"name": "vanilla", "strength": 80},
+      {"name": "sweet", "strength": 65},
+      {"name": "amber", "strength": 55},
+      {"name": "boozy", "strength": 40}
+    ],
+    "seasons": {"spring": 25, "summer": 5, "autumn": 90, "winter": 100, "day": 40, "night": 95},
+    "longevity": 5,
+    "projection": 4,
+    "sources": [
+      "https://us.viktor-rolf.com/fragrance/spicebomb-extreme-eau-de-parfum-VKR_034.html",
+      "https://www.boots.com/viktor-and-rolf-spicebomb-extreme-edt-50ml-10193289",
+      "https://www.parfumo.com/Perfumes/Viktor_Rolf/Spicebomb_Extreme",
+      "https://www.notino.co.uk/viktor-rolf/spicebomb-extreme-eau-de-parfum-for-men/"
+    ]
+  },
+  "armani-stronger-with-you-intensely-edp": {
+    "year": 2019,
+    "perfumers": ["Cécile Matton"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Pink Pepper", "Juniper Berry", "Violet"],
+      "heart": ["Lavender", "Sage", "Cinnamon", "Iris", "Toffee"],
+      "base": ["Chestnut Accord", "Vanilla", "Tonka Bean", "Suede", "Amberwood"]
+    },
+    "accords": [
+      {"name": "sweet", "strength": 100},
+      {"name": "vanilla", "strength": 85},
+      {"name": "amber", "strength": 75},
+      {"name": "warm spicy", "strength": 65},
+      {"name": "lavender", "strength": 50},
+      {"name": "leather", "strength": 35}
+    ],
+    "seasons": {"spring": 35, "summer": 10, "autumn": 90, "winter": 100, "day": 45, "night": 95},
+    "longevity": 5,
+    "projection": 4,
+    "sources": [
+      "https://www.armanibeauty.com/int/fragrances/men-s-fragrance/emporio-armani/emporio-armani-stronger-with-you-intensely/ww-00180-arm.html",
+      "https://www.notino.co.uk/armani/emporio-stronger-with-you-intensely-eau-de-parfum-for-men/",
+      "https://basenotes.com/fragrances/emporio-armani-stronger-with-you-intensely-by-giorgio-armani.26157632",
+      "https://www.parfumo.com/Perfumes/Giorgio_Armani/emporio-armani-stronger-with-you-intensely-1"
+    ]
+  },
+  "tom-ford-oud-wood-edp": {
+    "year": 2007,
+    "perfumers": ["Richard Herpin"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Rosewood", "Cardamom", "Chinese Pepper"],
+      "heart": ["Oud", "Sandalwood", "Vetiver"],
+      "base": ["Tonka Bean", "Vanilla", "Amber"]
+    },
+    "accords": [
+      {"name": "woody", "strength": 100},
+      {"name": "oud", "strength": 85},
+      {"name": "warm spicy", "strength": 65},
+      {"name": "amber", "strength": 55},
+      {"name": "smoky", "strength": 45},
+      {"name": "sweet", "strength": 35}
+    ],
+    "seasons": {"spring": 55, "summer": 25, "autumn": 90, "winter": 85, "day": 70, "night": 80},
+    "longevity": 3,
+    "projection": 2,
+    "sources": [
+      "https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum",
+      "https://basenotes.com/fragrances/oud-wood-by-tom-ford.26125942",
+      "https://www.harrods.com/en-is/p/tom-ford-oud-wood-eau-de-parfum-30ml-000000000007894794",
+      "https://www.sephora.com/product/oud-wood-P393167"
+    ]
+  },
+  "mfk-baccarat-rouge-540-edp": {
+    "year": 2015,
+    "perfumers": ["Francis Kurkdjian"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Saffron", "Jasmine"],
+      "heart": ["Amberwood", "Ambergris"],
+      "base": ["Fir Resin", "Cedar"]
+    },
+    "accords": [
+      {"name": "amber", "strength": 100},
+      {"name": "sweet", "strength": 80},
+      {"name": "woody", "strength": 70},
+      {"name": "warm spicy", "strength": 55},
+      {"name": "floral", "strength": 45},
+      {"name": "balsamic", "strength": 35}
+    ],
+    "seasons": {"spring": 70, "summer": 45, "autumn": 90, "winter": 85, "day": 70, "night": 90},
+    "longevity": 5,
+    "projection": 4,
+    "sources": [
+      "https://www.franciskurkdjian.com/int-en/p/baccarat-rouge-540-eau-de-parfum-RA12238.html",
+      "https://www.harrods.com/en-us/p/maison-francis-kurkdjian-baccarat-rouge-540-eau-de-parfum-70ml-000000000005170356",
+      "https://basenotes.com/fragrances/baccarat-rouge-540-by-maison-francis-kurkdjian.26148409"
+    ]
+  }
+}
