@@ -423,5 +423,654 @@
       "https://www.harrods.com/en-us/p/maison-francis-kurkdjian-baccarat-rouge-540-eau-de-parfum-70ml-000000000005170356",
       "https://basenotes.com/fragrances/baccarat-rouge-540-by-maison-francis-kurkdjian.26148409"
     ]
+  },
+  "le-labo-santal-33-edp": {
+    "year": 2011,
+    "perfumers": ["Frank Voelkl"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Violet accord", "Cardamom"],
+      "heart": ["Iris", "Papyrus", "Ambrox"],
+      "base": ["Cedarwood", "Leather", "Australian sandalwood"]
+    },
+    "accords": [
+      {"name": "woody", "strength": 100},
+      {"name": "leather", "strength": 70},
+      {"name": "warm spicy", "strength": 62},
+      {"name": "powdery", "strength": 55},
+      {"name": "musky", "strength": 48},
+      {"name": "earthy", "strength": 40}
+    ],
+    "seasons": {"spring": 70, "summer": 50, "autumn": 92, "winter": 78, "day": 88, "night": 75},
+    "longevity": 4,
+    "projection": 4,
+    "sources": [
+      "https://www.lelabofragrances.com/santal-33-147.html",
+      "https://www.libertylondon.com/us/santal-33-eau-de-parfum-50ml-322897.html",
+      "https://boisdejasmin.com/2011/04/le-labo-santal-33-new-fragrance-release.html"
+    ]
+  },
+  "margiela-replica-by-the-fireplace-edt": {
+    "year": 2015,
+    "perfumers": ["Marie Salamagne"],
+    "concentration": "Eau de Toilette",
+    "notes": {
+      "top": ["Clove oil", "Pink pepper", "Orange flower"],
+      "heart": ["Chestnut accord", "Guaiac wood"],
+      "base": ["Vanilla accord", "Cashmeran"]
+    },
+    "accords": [
+      {"name": "smoky", "strength": 100},
+      {"name": "woody", "strength": 88},
+      {"name": "vanilla", "strength": 72},
+      {"name": "warm spicy", "strength": 65},
+      {"name": "sweet", "strength": 58},
+      {"name": "balsamic", "strength": 45}
+    ],
+    "seasons": {"spring": 30, "summer": 10, "autumn": 92, "winter": 100, "day": 60, "night": 90},
+    "longevity": 3,
+    "projection": 3,
+    "sources": [
+      "https://www.lookfantastic.com/p/13183498/",
+      "https://lampoonmagazine.com/maison-margiela-replica-by-the-fireplace/",
+      "https://www.scentsplit.com/products/maison-martin-margiela-by-the-fireplace-sample-decants"
+    ]
+  },
+  "byredo-gypsy-water-edp": {
+    "year": 2008,
+    "perfumers": ["Jérôme Epinette"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Bergamot", "Juniper berries", "Lemon", "Pepper"],
+      "heart": ["Incense", "Orris", "Pine needles"],
+      "base": ["Amber", "Sandalwood", "Vanilla"]
+    },
+    "accords": [
+      {"name": "woody", "strength": 100},
+      {"name": "fresh spicy", "strength": 78},
+      {"name": "citrus", "strength": 70},
+      {"name": "aromatic", "strength": 64},
+      {"name": "powdery", "strength": 50},
+      {"name": "vanilla", "strength": 45}
+    ],
+    "seasons": {"spring": 92, "summer": 75, "autumn": 80, "winter": 55, "day": 95, "night": 60},
+    "longevity": 3,
+    "projection": 3,
+    "sources": [
+      "https://www.byredo.com/us_en/gypsy-water-eau-de-parfum-100ml",
+      "https://www.osmoz.com/perfumes/byredo-parfums/3250/gypsy-water"
+    ]
+  },
+  "jo-malone-wood-sage-sea-salt-cologne": {
+    "year": 2014,
+    "perfumers": ["Christine Nagel"],
+    "concentration": "Cologne",
+    "notes": {
+      "top": ["Ambrette seeds"],
+      "heart": ["Sea salt"],
+      "base": ["Sage"]
+    },
+    "accords": [
+      {"name": "salty", "strength": 100},
+      {"name": "aromatic", "strength": 85},
+      {"name": "mineral", "strength": 72},
+      {"name": "woody", "strength": 60},
+      {"name": "musky", "strength": 50},
+      {"name": "aquatic", "strength": 42}
+    ],
+    "seasons": {"spring": 92, "summer": 100, "autumn": 45, "winter": 20, "day": 100, "night": 40},
+    "longevity": 2,
+    "projection": 2,
+    "sources": [
+      "https://www.johnlewis.com/jo-malone-london-wood-sage-sea-salt-cologne/p1667615",
+      "https://nstperfume.com/2014/05/23/jo-malone-wood-sage-sea-salt-new-fragrance/"
+    ]
+  },
+  "tom-ford-lost-cherry-edp": {
+    "year": 2018,
+    "perfumers": ["Louise Turner"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Sour cherry", "Almond", "Cherry liqueur"],
+      "heart": ["Rose", "Jasmine", "Plum"],
+      "base": ["Tonka bean", "Peru balsam", "Sandalwood", "Vetiver", "Cedar", "Benzoin", "Cinnamon"]
+    },
+    "accords": [
+      {"name": "fruity", "strength": 100},
+      {"name": "sweet", "strength": 90},
+      {"name": "balsamic", "strength": 62},
+      {"name": "woody", "strength": 55},
+      {"name": "rose", "strength": 48},
+      {"name": "warm spicy", "strength": 45}
+    ],
+    "seasons": {"spring": 45, "summer": 25, "autumn": 92, "winter": 95, "day": 60, "night": 95},
+    "longevity": 4,
+    "projection": 4,
+    "sources": [
+      "https://www.lookfantastic.com/tom-ford-lost-cherry-eau-de-parfum-spray-50ml/12709335.html",
+      "https://www.johnlewis.com/tom-ford-private-blend-lost-cherry-eau-de-parfum/p3837293",
+      "https://boisdejasmin.com/2019/02/tom-ford-lost-cherry-perfume-review.html"
+    ]
+  },
+  "tom-ford-tobacco-vanille-edp": {
+    "year": 2007,
+    "perfumers": ["Olivier Gillotin"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Tobacco", "Ginger", "Spices"],
+      "heart": ["Tonka bean", "Tobacco flower", "Cocoa", "Vanilla"],
+      "base": ["Sweet wood sap", "Dried fruit accord"]
+    },
+    "accords": [
+      {"name": "tobacco", "strength": 100},
+      {"name": "vanilla", "strength": 92},
+      {"name": "warm spicy", "strength": 76},
+      {"name": "sweet", "strength": 70},
+      {"name": "gourmand", "strength": 58},
+      {"name": "woody", "strength": 45}
+    ],
+    "seasons": {"spring": 25, "summer": 10, "autumn": 90, "winter": 100, "day": 55, "night": 98},
+    "longevity": 5,
+    "projection": 5,
+    "sources": [
+      "https://www.lookfantastic.com/tom-ford-tobacco-vanille-eau-de-parfum-spray-50ml/12709323.html",
+      "https://www.tomfordbeauty.com/products/tobacco-vanille-eau-de-parfum",
+      "https://www.luckyscent.com/products/tobacco-vanille-by-tom-ford-private-blend"
+    ]
+  },
+  "tom-ford-neroli-portofino-edp": {
+    "year": 2007,
+    "perfumers": ["Rodrigo Flores-Roux"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Italian bergamot", "Winter yellow mandarin", "Sicilian lemon"],
+      "heart": ["Tunisian neroli", "Orange flower", "Lavender"],
+      "base": ["Amber", "Rosemary"]
+    },
+    "accords": [
+      {"name": "citrus", "strength": 100},
+      {"name": "white floral", "strength": 72},
+      {"name": "aromatic", "strength": 60},
+      {"name": "fresh", "strength": 55},
+      {"name": "amber", "strength": 35},
+      {"name": "fresh spicy", "strength": 25}
+    ],
+    "seasons": {"spring": 85, "summer": 100, "autumn": 35, "winter": 15, "day": 100, "night": 35},
+    "longevity": 3,
+    "projection": 3,
+    "sources": [
+      "https://www.lookfantastic.com/p/tom-ford-neroli-portofino-eau-de-parfum-spray-50ml/12709317",
+      "https://boisdejasmin.com/?p=303"
+    ]
+  },
+  "kilian-love-dont-be-shy-edp": {
+    "year": 2007,
+    "perfumers": ["Calice Becker"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Neroli"],
+      "heart": ["Orange blossom", "Rose", "Honeysuckle"],
+      "base": ["Marshmallow", "Cistus labdanum"]
+    },
+    "accords": [
+      {"name": "sweet", "strength": 100},
+      {"name": "white floral", "strength": 80},
+      {"name": "vanilla", "strength": 65},
+      {"name": "gourmand", "strength": 60},
+      {"name": "citrus", "strength": 40},
+      {"name": "balsamic", "strength": 30}
+    ],
+    "seasons": {"spring": 80, "summer": 45, "autumn": 85, "winter": 75, "day": 70, "night": 90},
+    "longevity": 4,
+    "projection": 4,
+    "sources": [
+      "https://johnlewis.com/kilian-paris-love-dont-be-shy-eau-de-parfum/p4931223"
+    ]
+  },
+  "byredo-mojave-ghost-edp": {
+    "year": 2014,
+    "perfumers": ["Jérôme Epinette"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Ambrette", "Naseberry"],
+      "heart": ["Magnolia", "Sandalwood", "Violet"],
+      "base": ["Cedarwood", "Musk", "Vetiver"]
+    },
+    "accords": [
+      {"name": "woody", "strength": 100},
+      {"name": "musky", "strength": 82},
+      {"name": "powdery", "strength": 65},
+      {"name": "floral", "strength": 55},
+      {"name": "fruity", "strength": 40},
+      {"name": "amber", "strength": 30}
+    ],
+    "seasons": {"spring": 90, "summer": 75, "autumn": 70, "winter": 40, "day": 95, "night": 50},
+    "longevity": 3,
+    "projection": 2,
+    "sources": [
+      "https://www.byredo.com/us_en/p/mojave-ghost-eau-de-parfum",
+      "https://www.scento.com/perfumes/mojave-ghost-byredo.md",
+      "https://www.luckyscent.com/product/64163/mojave-ghost-by-byredo"
+    ]
+  },
+  "margiela-replica-lazy-sunday-morning-edt": {
+    "year": 2013,
+    "perfumers": ["Louise Turner"],
+    "concentration": "Eau de Toilette",
+    "notes": {
+      "top": ["Pear", "Lily of the valley", "Aldehydes", "Ambrette seeds"],
+      "heart": ["Iris", "Rose", "Orange flower"],
+      "base": ["White musk", "Patchouli", "White woods"]
+    },
+    "accords": [
+      {"name": "musky", "strength": 100},
+      {"name": "white floral", "strength": 75},
+      {"name": "powdery", "strength": 65},
+      {"name": "aldehydic", "strength": 55},
+      {"name": "fresh", "strength": 50},
+      {"name": "fruity", "strength": 35}
+    ],
+    "seasons": {"spring": 100, "summer": 85, "autumn": 50, "winter": 30, "day": 100, "night": 30},
+    "longevity": 3,
+    "projection": 2,
+    "sources": [
+      "https://www.cultbeauty.co.uk/p/maison-margiela-replica-lazy-sunday-morning-eau-de-toilette-100ml/13183504/",
+      "https://www.scento.com/perfumes/lazy-sunday-morning-maison-margiela.md"
+    ]
+  },
+  "diptyque-philosykos-edt": {
+    "year": 1996,
+    "perfumers": ["Olivia Giacobetti"],
+    "concentration": "Eau de Toilette",
+    "notes": {
+      "top": ["Black pepper"],
+      "heart": ["Fig leaf", "Fig tree sap"],
+      "base": ["Fig tree wood", "White woods"]
+    },
+    "accords": [
+      {"name": "green", "strength": 100},
+      {"name": "woody", "strength": 80},
+      {"name": "lactonic", "strength": 60},
+      {"name": "fruity", "strength": 50},
+      {"name": "coconut", "strength": 40},
+      {"name": "fresh spicy", "strength": 25}
+    ],
+    "seasons": {"spring": 85, "summer": 100, "autumn": 55, "winter": 20, "day": 100, "night": 35},
+    "longevity": 2,
+    "projection": 2,
+    "sources": [
+      "https://www.spacenk.com/uk/fragrance/personal-fragrance/fragrance/philosykos-eau-de-toilette-MUS300023197.html",
+      "https://johnlewis.com/diptyque-philosykos-eau-de-toilette/p375433",
+      "https://en.wikipedia.org/wiki/Olivia_Giacobetti"
+    ]
+  },
+  "escentric-molecule-01": {
+    "perfumers": ["Geza Schoen"],
+    "concentration": "Eau de Toilette",
+    "notes": {
+      "top": [],
+      "heart": ["Iso E Super"],
+      "base": []
+    },
+    "accords": [
+      {"name": "woody", "strength": 100},
+      {"name": "musky", "strength": 55},
+      {"name": "amber", "strength": 40},
+      {"name": "mineral", "strength": 30}
+    ],
+    "seasons": {"spring": 85, "summer": 80, "autumn": 85, "winter": 70, "day": 95, "night": 65},
+    "longevity": 3,
+    "projection": 1,
+    "sources": [
+      "https://www.libertylondon.com/us/molecule-01-eau-de-toilette-100ml-272146.html",
+      "https://www.escentric.com/pages/about-escentric-molecules",
+      "https://nstperfume.com/2006/05/12/fragrance-review-escentric-01-by-escentric-molecules/"
+    ]
+  },
+  "chanel-coco-mademoiselle-edp": {
+    "year": 2001,
+    "perfumers": ["Jacques Polge"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Orange"],
+      "heart": ["Jasmine", "May rose"],
+      "base": ["Patchouli", "Vetiver"]
+    },
+    "accords": [
+      {"name": "patchouli", "strength": 100},
+      {"name": "citrus", "strength": 84},
+      {"name": "rose", "strength": 74},
+      {"name": "woody", "strength": 64},
+      {"name": "white floral", "strength": 56},
+      {"name": "earthy", "strength": 42}
+    ],
+    "seasons": {"spring": 85, "summer": 55, "autumn": 90, "winter": 70, "day": 90, "night": 75},
+    "longevity": 4,
+    "projection": 4,
+    "sources": [
+      "https://www.ulta.com/p/coco-mademoiselle-eau-de-parfum-spray-pimprod2015831?sku=2055113"
+    ]
+  },
+  "chanel-no5-edp": {
+    "year": 1986,
+    "perfumers": ["Jacques Polge", "Ernest Beaux"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Aldehydes", "Citrus notes"],
+      "heart": ["May rose", "Grasse jasmine"],
+      "base": ["Bourbon vanilla"]
+    },
+    "accords": [
+      {"name": "aldehydic", "strength": 100},
+      {"name": "floral", "strength": 88},
+      {"name": "powdery", "strength": 80},
+      {"name": "rose", "strength": 70},
+      {"name": "white floral", "strength": 62},
+      {"name": "vanilla", "strength": 48}
+    ],
+    "seasons": {"spring": 75, "summer": 45, "autumn": 85, "winter": 90, "day": 70, "night": 85},
+    "longevity": 4,
+    "projection": 4,
+    "sources": [
+      "https://www.ulta.com/p/n5-eau-de-parfum-spray-pimprod2015864?sku=2269167"
+    ]
+  },
+  "dior-jadore-edp": {
+    "year": 1999,
+    "perfumers": ["Calice Becker"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": [],
+      "heart": ["Ylang-ylang", "Damascus rose", "Jasmine"],
+      "base": []
+    },
+    "accords": [
+      {"name": "white floral", "strength": 100},
+      {"name": "floral", "strength": 90},
+      {"name": "fruity", "strength": 60},
+      {"name": "rose", "strength": 55},
+      {"name": "sweet", "strength": 45},
+      {"name": "musky", "strength": 35}
+    ],
+    "seasons": {"spring": 95, "summer": 85, "autumn": 65, "winter": 55, "day": 95, "night": 60},
+    "longevity": 4,
+    "projection": 3,
+    "sources": [
+      "https://www.ulta.com/p/jadore-eau-de-parfum-pimprod2051019?sku=2636407"
+    ]
+  },
+  "dior-miss-dior-edp": {
+    "year": 2026,
+    "perfumers": ["Francis Kurkdjian"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": [],
+      "heart": ["Centifolia rose"],
+      "base": ["Vanilla", "Tonka bean", "Sandalwood accord"]
+    },
+    "accords": [
+      {"name": "rose", "strength": 100},
+      {"name": "vanilla", "strength": 85},
+      {"name": "sweet", "strength": 70},
+      {"name": "woody", "strength": 60},
+      {"name": "powdery", "strength": 50},
+      {"name": "patchouli", "strength": 40}
+    ],
+    "seasons": {"spring": 95, "summer": 60, "autumn": 80, "winter": 70, "day": 90, "night": 70},
+    "longevity": 4,
+    "projection": 3,
+    "sources": [
+      "https://www.ulta.com/p/miss-dior-eau-de-parfum-pimprod2060794?sku=2658951",
+      "https://www.whowhatwear.com/beauty/fragrance/dior-miss-dior-eau-de-parfum-2026"
+    ]
+  },
+  "ysl-libre-edp": {
+    "year": 2019,
+    "perfumers": ["Anne Flipo", "Carlos Benaïm"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Lavender essence"],
+      "heart": ["Orange blossom"],
+      "base": ["Musk accord", "Vanilla"]
+    },
+    "accords": [
+      {"name": "aromatic", "strength": 100},
+      {"name": "white floral", "strength": 90},
+      {"name": "vanilla", "strength": 78},
+      {"name": "citrus", "strength": 58},
+      {"name": "musky", "strength": 55},
+      {"name": "amber", "strength": 45}
+    ],
+    "seasons": {"spring": 85, "summer": 60, "autumn": 90, "winter": 80, "day": 85, "night": 85},
+    "longevity": 4,
+    "projection": 4,
+    "sources": [
+      "https://www.ulta.com/p/libre-eau-de-parfum-with-orange-blossom-lavender-pimprod2008599?sku=2553366"
+    ]
+  },
+  "ysl-black-opium-edp": {
+    "year": 2014,
+    "perfumers": ["Nathalie Lorson", "Marie Salamagne", "Olivier Cresp", "Honorine Blanc"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Coffee"],
+      "heart": ["White flowers"],
+      "base": ["Vanilla"]
+    },
+    "accords": [
+      {"name": "coffee", "strength": 100},
+      {"name": "vanilla", "strength": 92},
+      {"name": "sweet", "strength": 85},
+      {"name": "gourmand", "strength": 75},
+      {"name": "white floral", "strength": 60},
+      {"name": "warm spicy", "strength": 45}
+    ],
+    "seasons": {"spring": 50, "summer": 25, "autumn": 92, "winter": 100, "day": 55, "night": 100},
+    "longevity": 5,
+    "projection": 4,
+    "sources": [
+      "https://www.ulta.com/p/black-opium-eau-de-parfum-with-coffee-white-flowers-xlsImpprod12951153?sku=2292759"
+    ]
+  },
+  "lancome-la-vie-est-belle-edp": {
+    "year": 2012,
+    "perfumers": ["Olivier Polge", "Dominique Ropion", "Anne Flipo"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Pear", "Blackcurrant"],
+      "heart": ["Iris pallida concrete", "Orange blossom", "Jasmine sambac"],
+      "base": ["Patchouli", "Tonka bean", "Vanilla", "Praline"]
+    },
+    "accords": [
+      {"name": "sweet", "strength": 100},
+      {"name": "gourmand", "strength": 88},
+      {"name": "vanilla", "strength": 80},
+      {"name": "fruity", "strength": 66},
+      {"name": "powdery", "strength": 58},
+      {"name": "patchouli", "strength": 50}
+    ],
+    "seasons": {"spring": 62, "summer": 35, "autumn": 92, "winter": 88, "day": 75, "night": 85},
+    "longevity": 5,
+    "projection": 4,
+    "sources": [
+      "https://www.johnlewis.com/lancome-la-vie-est-belle-eau-de-parfum/p6377797"
+    ]
+  },
+  "ch-good-girl-edp": {
+    "year": 2016,
+    "perfumers": ["Louise Turner", "Quentin Bisch"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Almond"],
+      "heart": ["Tuberose", "Jasmine sambac"],
+      "base": ["Tonka bean", "Cocoa"]
+    },
+    "accords": [
+      {"name": "sweet", "strength": 100},
+      {"name": "white floral", "strength": 85},
+      {"name": "gourmand", "strength": 78},
+      {"name": "vanilla", "strength": 65},
+      {"name": "warm spicy", "strength": 50},
+      {"name": "coffee", "strength": 40}
+    ],
+    "seasons": {"spring": 50, "summer": 25, "autumn": 90, "winter": 88, "day": 55, "night": 95},
+    "longevity": 4,
+    "projection": 4,
+    "sources": [
+      "https://www.lookfantastic.com/p/carolina-herrera-good-girl-eau-de-parfum-80ml/11833694/",
+      "https://www.carolinaherrera.com/pt/en/editorial/fragrance-good-girl-chapter-1"
+    ]
+  },
+  "gucci-bloom-edp": {
+    "year": 2017,
+    "perfumers": ["Alberto Morillas"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Rangoon creeper"],
+      "heart": ["Jasmine bud"],
+      "base": ["Natural tuberose"]
+    },
+    "accords": [
+      {"name": "white floral", "strength": 100},
+      {"name": "floral", "strength": 82},
+      {"name": "green", "strength": 45},
+      {"name": "powdery", "strength": 40},
+      {"name": "sweet", "strength": 35},
+      {"name": "musky", "strength": 30}
+    ],
+    "seasons": {"spring": 95, "summer": 78, "autumn": 55, "winter": 35, "day": 92, "night": 55},
+    "longevity": 4,
+    "projection": 3,
+    "sources": [
+      "https://johnlewis.com/gucci-bloom-eau-de-parfum/p3307527",
+      "https://www.lookfantastic.com/p/gucci-bloom-for-her-eau-de-parfum-50ml/14680186/",
+      "https://nstperfume.com/2017/08/16/gucci-bloom-fragrance-review/"
+    ]
+  },
+  "viktor-rolf-flowerbomb-edp": {
+    "year": 2005,
+    "perfumers": ["Olivier Polge", "Carlos Benaïm", "Domitille Bertier"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Tea", "Bergamot", "Freesia"],
+      "heart": ["Jasmine sambac", "Cattleya orchid", "Centifolia rose"],
+      "base": ["Amber", "Patchouli"]
+    },
+    "accords": [
+      {"name": "sweet", "strength": 100},
+      {"name": "floral", "strength": 90},
+      {"name": "patchouli", "strength": 70},
+      {"name": "amber", "strength": 62},
+      {"name": "powdery", "strength": 55},
+      {"name": "vanilla", "strength": 50}
+    ],
+    "seasons": {"spring": 70, "summer": 35, "autumn": 90, "winter": 88, "day": 70, "night": 90},
+    "longevity": 5,
+    "projection": 4,
+    "sources": [
+      "https://johnlewis.com/viktor-rolf-flowerbomb-eau-de-parfum/p89494",
+      "https://nstperfume.com/2005/07/22/perfume-review-viktor-rolf-flowerbomb/"
+    ]
+  },
+  "marc-jacobs-daisy-edt": {
+    "year": 2007,
+    "perfumers": ["Alberto Morillas"],
+    "concentration": "Eau de Toilette",
+    "notes": {
+      "top": ["Blood grapefruit", "Wild strawberry", "Violet leaf"],
+      "heart": ["Gardenia", "Jasmine", "Violet"],
+      "base": ["Musk", "Vanilla", "White wood"]
+    },
+    "accords": [
+      {"name": "floral", "strength": 100},
+      {"name": "fruity", "strength": 80},
+      {"name": "white floral", "strength": 65},
+      {"name": "green", "strength": 52},
+      {"name": "musky", "strength": 48},
+      {"name": "citrus", "strength": 42}
+    ],
+    "seasons": {"spring": 98, "summer": 88, "autumn": 45, "winter": 25, "day": 98, "night": 35},
+    "longevity": 3,
+    "projection": 2,
+    "sources": [
+      "https://www.johnlewis.com/marc-jacobs-daisy-eau-de-toilette/p12318",
+      "https://nstperfume.com/2007/09/11/marc-jacobs-daisy-fragrance-review/"
+    ]
+  },
+  "prada-paradoxe-edp": {
+    "year": 2022,
+    "perfumers": ["Nadège Le Garlantezec", "Shyamala Maisondieu", "Antoine Maisondieu"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Neroli"],
+      "heart": ["Amber"],
+      "base": ["Musk"]
+    },
+    "accords": [
+      {"name": "amber", "strength": 100},
+      {"name": "musky", "strength": 88},
+      {"name": "white floral", "strength": 75},
+      {"name": "sweet", "strength": 65},
+      {"name": "citrus", "strength": 45},
+      {"name": "vanilla", "strength": 42}
+    ],
+    "seasons": {"spring": 85, "summer": 60, "autumn": 85, "winter": 65, "day": 85, "night": 75},
+    "longevity": 4,
+    "projection": 3,
+    "sources": [
+      "https://www.nordstrom.com/s/paradoxe-eau-de-parfum/7095080",
+      "https://johnlewis.com/prada-paradoxe-eau-de-parfum/p109134195"
+    ]
+  },
+  "armani-my-way-edp": {
+    "year": 2020,
+    "perfumers": ["Carlos Benaïm", "Bruno Jovanovic"],
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Bergamot", "Orange blossom"],
+      "heart": ["Tuberose", "Jasmine"],
+      "base": ["Vanilla", "Cedarwood", "White musk"]
+    },
+    "accords": [
+      {"name": "white floral", "strength": 100},
+      {"name": "floral", "strength": 85},
+      {"name": "citrus", "strength": 62},
+      {"name": "vanilla", "strength": 58},
+      {"name": "musky", "strength": 50},
+      {"name": "woody", "strength": 42}
+    ],
+    "seasons": {"spring": 90, "summer": 70, "autumn": 55, "winter": 35, "day": 90, "night": 50},
+    "longevity": 3,
+    "projection": 3,
+    "sources": [
+      "https://www.ulta.com/p/my-way-eau-de-parfum-pimprod2017056?sku=2569497",
+      "https://nstperfume.com/2020/07/17/giorgio-armani-my-way-new-perfume/",
+      "https://scentadvice.com/my-way-armani/"
+    ]
+  },
+  "valentino-donna-born-in-roma-edp": {
+    "year": 2019,
+    "concentration": "Eau de Parfum",
+    "notes": {
+      "top": ["Blackcurrant", "Bergamot", "Pink pepper"],
+      "heart": ["Jasmine sambac", "Jasmine grandiflorum", "Jasmine tea"],
+      "base": ["Bourbon vanilla", "Cashmeran", "Guaiac wood"]
+    },
+    "accords": [
+      {"name": "vanilla", "strength": 100},
+      {"name": "white floral", "strength": 88},
+      {"name": "sweet", "strength": 80},
+      {"name": "woody", "strength": 62},
+      {"name": "amber", "strength": 55},
+      {"name": "fruity", "strength": 45}
+    ],
+    "seasons": {"spring": 60, "summer": 35, "autumn": 90, "winter": 85, "day": 60, "night": 90},
+    "longevity": 4,
+    "projection": 4,
+    "sources": [
+      "https://nstperfume.com/2019/07/04/valentino-donna-born-in-roma-new-fragrance",
+      "https://scentadvice.com/valentino-donna-born-in-roma-2019-valentino/",
+      "https://www.ulta.com/p/donna-born-in-roma-eau-de-parfum-pimprod2016295?sku=2568843"
+    ]
   }
 }
